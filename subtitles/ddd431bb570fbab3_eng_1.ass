@@ -1,0 +1,530 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.51,0:00:03.10,Default,,0,0,0,,{\b1}[MALE ANCHOR 4A]\NAfter her public "death,"{\b0}
+Dialogue: 1,0:00:03.14,0:00:04.72,Default,,0,0,0,,{\b1}Moon has been found alive,{\b0}
+Dialogue: 1,0:00:04.76,0:00:07.31,Default,,0,0,0,,{\b1}and Nice's Trust Value\Nhas plummeted.{\b0}
+Dialogue: 1,0:00:07.35,0:00:09.94,Default,,0,0,0,,{\b1}It seems the perfect hero\Nwill fall from the top ten{\b0}
+Dialogue: 1,0:00:09.98,0:00:11.48,Default,,0,0,0,,{\b1}just as he reached it.{\b0}
+Dialogue: 1,0:00:11.52,0:00:14.23,Default,,0,0,0,,{\b1}Meanwhile, God Eye,\Nformerly known as Enlighter,{\b0}
+Dialogue: 1,0:00:14.27,0:00:15.73,Default,,0,0,0,,{\b1}has taken Moon hostage,{\b0}
+Dialogue: 1,0:00:15.78,0:00:17.94,Default,,0,0,0,,{\b1}calling for Nice\Nto take action.{\b0}
+Dialogue: 1,0:00:17.99,0:00:21.62,Default,,0,0,0,,{\b1}They're trying to trap you!\NYou can't do what they say!{\b0}
+Dialogue: 1,0:00:21.66,0:00:23.33,Default,,0,0,0,,{\b1}[SUPPORTERS]\NSay no, don't go!{\b0}
+Dialogue: 1,0:00:23.37,0:00:24.99,Default,,0,0,0,,{\b1}Ice him out, Nice{\b0}
+Dialogue: 1,0:00:25.03,0:00:26.95,Default,,0,0,0,,{\b1}Say no, don't go!\NIce him out, Nice.{\b0}
+Dialogue: 1,0:00:27.00,0:00:29.79,Default,,0,0,0,,{\b1}[MISS J] Sorry, Mr. Shand.\NThis is my fault.{\b0}
+Dialogue: 1,0:00:29.83,0:00:32.29,Default,,0,0,0,,{\b1}Nobody on our team knew\Nwhere Moon went.{\b0}
+Dialogue: 1,0:00:32.38,0:00:34.09,Default,,0,0,0,,{\b1}I don't understand\Nhow he found her.{\b0}
+Dialogue: 1,0:00:34.13,0:00:35.17,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:00:35.21,0:00:36.46,Default,,0,0,0,,{\b1}[MISS J]\NBut rest assured.{\b0}
+Dialogue: 1,0:00:36.50,0:00:38.13,Default,,0,0,0,,{\b1}As long as we don't\Nadmit to anything,{\b0}
+Dialogue: 1,0:00:38.17,0:00:40.84,Default,,0,0,0,,{\b1}Nice and Moon's fans\Nwill stay on our side.{\b0}
+Dialogue: 1,0:00:40.89,0:00:43.09,Default,,0,0,0,,{\b1}They'll be our\Nfiercest soldiers.{\b0}
+Dialogue: 1,0:00:43.64,0:00:45.18,Default,,0,0,0,,{\b1}[MALE CIVILIAN 4A]\NEnlighter is bad news.{\b0}
+Dialogue: 1,0:00:45.22,0:00:46.85,Default,,0,0,0,,{\b1}He wants to see Nice fall!{\b0}
+Dialogue: 1,0:00:46.89,0:00:48.68,Default,,0,0,0,,{\b1}[FEMALE 4A] Everybody on\Nthe planet is jealous of Nice.{\b0}
+Dialogue: 1,0:00:48.73,0:00:50.27,Default,,0,0,0,,{\b1}[FEMALE 4B]\NThat Moon is a fake!{\b0}
+Dialogue: 1,0:00:50.31,0:00:51.64,Default,,0,0,0,,{\b1}It's gotta be an actor!{\b0}
+Dialogue: 1,0:00:51.69,0:00:54.10,Default,,0,0,0,,{\b1}[GOD EYE] [chuckles]\NOf course.{\b0}
+Dialogue: 1,0:00:54.15,0:00:57.36,Default,,0,0,0,,{\b1}The people's biases\Nblind them to the truth.{\b0}
+Dialogue: 1,0:00:57.40,0:01:00.32,Default,,0,0,0,,{\b1}Allow me to pull\Nthe wool from your eyes!{\b0}
+Dialogue: 1,0:01:00.36,0:01:02.45,Default,,0,0,0,,{\b1}Your hero is a sham!{\b0}
+Dialogue: 1,0:01:03.28,0:01:04.49,Default,,0,0,0,,{\b1}In one hour,{\b0}
+Dialogue: 1,0:01:04.53,0:01:06.62,Default,,0,0,0,,{\b1}I will kill his precious lover.{\b0}
+Dialogue: 1,0:01:06.66,0:01:10.12,Default,,0,0,0,,{\b1}Nice, if you want the world\Nto believe you're a hero,{\b0}
+Dialogue: 1,0:01:10.16,0:01:12.87,Default,,0,0,0,,{\b1}come save your woman\Nand tell us everything.{\b0}
+Dialogue: 1,0:01:12.92,0:01:14.71,Default,,0,0,0,,{\b1}Or show your true colors!{\b0}
+Dialogue: 1,0:01:14.75,0:01:15.71,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:01:15.75,0:01:18.38,Default,,0,0,0,,{\b1}Nice!\NYou can't go!{\b0}
+Dialogue: 1,0:01:19.38,0:01:22.26,Default,,0,0,0,,{\b1}You can't go!{\b0}
+Dialogue: 1,0:01:23.59,0:01:26.93,Default,,0,0,0,,{\b1}You can't go!{\b0}
+Dialogue: 1,0:01:28.85,0:01:30.43,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:01:31.10,0:01:33.73,Default,,0,0,0,,{\b1}If you want to see\Nyour Moon again,{\b0}
+Dialogue: 1,0:01:33.77,0:01:35.56,Default,,0,0,0,,{\b1}it's either now or never!{\b0}
+Dialogue: 1,0:01:35.61,0:01:37.73,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:01:38.90,0:01:40.28,Default,,0,0,0,,{\b1}Hm.{\b0}
+Dialogue: 1,0:01:40.32,0:01:41.74,Default,,0,0,0,,{\b1}Don't worry,{\b0}
+Dialogue: 1,0:01:41.78,0:01:43.53,Default,,0,0,0,,{\b1}he won't go anywhere.{\b0}
+Dialogue: 1,0:01:44.41,0:01:45.91,Default,,0,0,0,,{\b1}Now about Moon.{\b0}
+Dialogue: 1,0:01:45.95,0:01:47.12,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:01:47.16,0:01:48.91,Default,,0,0,0,,{\b1}We are already\Ndealing with her.{\b0}
+Dialogue: 1,0:01:48.95,0:01:51.29,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:03:25.84,0:03:27.97,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:03:28.34,0:03:30.60,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:03:35.06,0:03:36.39,Default,,0,0,0,,{\b1}[MISS J]\NTake a seat.{\b0}
+Dialogue: 1,0:03:36.43,0:03:38.10,Default,,0,0,0,,{\b1}You're stuck here, kid.{\b0}
+Dialogue: 1,0:03:38.14,0:03:39.69,Default,,0,0,0,,{\b1}Accept it.{\b0}
+Dialogue: 1,0:03:39.73,0:03:41.73,Default,,0,0,0,,{\b1}Your believers\Nwant you to stay,{\b0}
+Dialogue: 1,0:03:41.77,0:03:43.40,Default,,0,0,0,,{\b1}so you'll stay.{\b0}
+Dialogue: 1,0:03:43.44,0:03:45.86,Default,,0,0,0,,{\b1}They've waited for years\Nfor Nice to reach the top ten.{\b0}
+Dialogue: 1,0:03:46.74,0:03:48.24,Default,,0,0,0,,{\b1}[Lin Ling sighs]{\b0}
+Dialogue: 1,0:03:48.28,0:03:50.24,Default,,0,0,0,,{\b1}[LIN LING]\NWhat about Moon?{\b0}
+Dialogue: 1,0:03:50.28,0:03:51.91,Default,,0,0,0,,{\b1}[MISS J]\NShe's already dead.{\b0}
+Dialogue: 1,0:03:51.95,0:03:53.70,Default,,0,0,0,,{\b1}You expect her to die for them?{\b0}
+Dialogue: 1,0:03:53.74,0:03:55.66,Default,,0,0,0,,{\b1}Fans she doesn't even know?{\b0}
+Dialogue: 1,0:03:55.70,0:03:56.91,Default,,0,0,0,,{\b1}I certainly do!{\b0}
+Dialogue: 1,0:03:56.95,0:03:59.04,Default,,0,0,0,,{\b1}Without them,\Nyou're both nothing!{\b0}
+Dialogue: 1,0:03:59.08,0:04:00.92,Default,,0,0,0,,{\b1}Your fans made you!{\b0}
+Dialogue: 1,0:04:00.96,0:04:03.63,Default,,0,0,0,,{\b1}They gave you your looks,\Nyour powers.{\b0}
+Dialogue: 1,0:04:03.67,0:04:05.34,Default,,0,0,0,,{\b1}You wanna be a hero?{\b0}
+Dialogue: 1,0:04:05.38,0:04:06.42,Default,,0,0,0,,{\b1}Wanna be Nice?{\b0}
+Dialogue: 1,0:04:06.46,0:04:07.67,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:07.72,0:04:09.68,Default,,0,0,0,,{\b1}Then this is your life!{\b0}
+Dialogue: 1,0:04:11.05,0:04:12.14,Default,,0,0,0,,{\b1}[sighs]{\b0}
+Dialogue: 1,0:04:12.18,0:04:14.60,Default,,0,0,0,,{\b1}She's fine, we have a plan.{\b0}
+Dialogue: 1,0:04:14.64,0:04:16.85,Default,,0,0,0,,{\b1}Mr. Shand found\Nsomeone to save her.{\b0}
+Dialogue: 1,0:04:16.89,0:04:18.31,Default,,0,0,0,,{\b1}[static]{\b0}
+Dialogue: 1,0:04:18.35,0:04:19.85,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:04:19.89,0:04:21.52,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:04:22.23,0:04:24.15,Default,,0,0,0,,{\b1}[MALE ANCHOR 4A] The\NAssociation makes their move!{\b0}
+Dialogue: 1,0:04:24.19,0:04:26.27,Default,,0,0,0,,{\b1}Treeman's very own Blankster\Nis on the scene,{\b0}
+Dialogue: 1,0:04:26.32,0:04:29.40,Default,,0,0,0,,{\b1}but will he be able to bring\Nthis to a peaceful resolution?{\b0}
+Dialogue: 1,0:04:29.45,0:04:31.49,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:04:31.53,0:04:34.20,Default,,0,0,0,,{\b1}Ah, they sent in\Nthe clean-up specialist.{\b0}
+Dialogue: 1,0:04:34.24,0:04:38.54,Default,,0,0,0,,{\b1}Ironic, since he's doing\Nyour dirty work, Nice.{\b0}
+Dialogue: 1,0:04:39.21,0:04:40.71,Default,,0,0,0,,{\b1}Blankster?{\b0}
+Dialogue: 1,0:04:40.75,0:04:42.04,Default,,0,0,0,,{\b1}Who is he?{\b0}
+Dialogue: 1,0:04:42.08,0:04:44.42,Default,,0,0,0,,{\b1}He's famous for his iron fist.{\b0}
+Dialogue: 1,0:04:44.84,0:04:46.05,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:04:46.09,0:04:48.17,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:04:52.43,0:04:53.97,Default,,0,0,0,,{\b1}Ugh!{\b0}
+Dialogue: 1,0:04:55.30,0:04:57.06,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:04:57.72,0:04:59.06,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:04:59.10,0:05:00.64,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:05:00.69,0:05:03.48,Default,,0,0,0,,{\b1}[MISS J] Not only do his\Npunches deal physical damage.{\b0}
+Dialogue: 1,0:05:03.52,0:05:05.82,Default,,0,0,0,,{\b1}They also destroy\Nhis opponent's memories.{\b0}
+Dialogue: 1,0:05:05.86,0:05:07.99,Default,,0,0,0,,{\b1}[grunts]\NI'll be your host...{\b0}
+Dialogue: 1,0:05:08.03,0:05:09.32,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:05:09.36,0:05:11.40,Default,,0,0,0,,{\b1}[both groan]{\b0}
+Dialogue: 1,0:05:13.03,0:05:14.53,Default,,0,0,0,,{\b1}Wait, what?\NHe just--{\b0}
+Dialogue: 1,0:05:14.57,0:05:16.24,Default,,0,0,0,,{\b1}Outside this tower{\b0}
+Dialogue: 1,0:05:16.28,0:05:18.16,Default,,0,0,0,,{\b1}God Eye and Moon\Nare the only ones{\b0}
+Dialogue: 1,0:05:18.20,0:05:19.79,Default,,0,0,0,,{\b1}who know your identity.{\b0}
+Dialogue: 1,0:05:19.83,0:05:21.54,Default,,0,0,0,,{\b1}-If we erase their memories.\N-[electricity crackling]{\b0}
+Dialogue: 1,0:05:21.58,0:05:24.92,Default,,0,0,0,,{\b1}No one apart from our team\Nwill know you're Lin Ling.{\b0}
+Dialogue: 1,0:05:26.00,0:05:27.88,Default,,0,0,0,,{\b1}After everything\Nthat's happened...{\b0}
+Dialogue: 1,0:05:28.42,0:05:29.84,Default,,0,0,0,,{\b1}this could be good.{\b0}
+Dialogue: 1,0:05:30.42,0:05:31.76,Default,,0,0,0,,{\b1}Maybe she should forget.{\b0}
+Dialogue: 1,0:05:31.80,0:05:33.97,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:34.01,0:05:35.51,Default,,0,0,0,,{\b1}[GOD EYE]\NThere it is.{\b0}
+Dialogue: 1,0:05:35.55,0:05:37.10,Default,,0,0,0,,{\b1}A weakness.{\b0}
+Dialogue: 1,0:05:37.14,0:05:38.72,Default,,0,0,0,,{\b1}[metal clanking]{\b0}
+Dialogue: 1,0:05:38.76,0:05:40.02,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:05:40.06,0:05:41.94,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:05:41.98,0:05:43.64,Default,,0,0,0,,{\b1}[glass shattering]{\b0}
+Dialogue: 1,0:05:45.56,0:05:47.86,Default,,0,0,0,,{\b1}-Ugh! -[GOD EYE] It's clear\Nhow much effort Treeman{\b0}
+Dialogue: 1,0:05:47.90,0:05:49.53,Default,,0,0,0,,{\b1}poured into your persona.{\b0}
+Dialogue: 1,0:05:49.57,0:05:52.65,Default,,0,0,0,,{\b1}Your imperfections are nearly\Nimpossible to perceive.{\b0}
+Dialogue: 1,0:05:52.70,0:05:55.36,Default,,0,0,0,,{\b1}I'm sure that's gained you\Na good deal of trust.{\b0}
+Dialogue: 1,0:05:55.41,0:05:57.28,Default,,0,0,0,,{\b1}Sadly, for you...{\b0}
+Dialogue: 1,0:05:58.91,0:06:02.00,Default,,0,0,0,,{\b1}the truth will prevail,\Nwhether you like it or not!{\b0}
+Dialogue: 1,0:06:02.71,0:06:04.79,Default,,0,0,0,,{\b1}You're kidding.\NWhere did he find this?{\b0}
+Dialogue: 1,0:06:04.83,0:06:07.17,Default,,0,0,0,,{\b1}-[phone beeping]\N-Yes, sir?{\b0}
+Dialogue: 1,0:06:07.21,0:06:09.55,Default,,0,0,0,,{\b1}[SHAND]\NIntercept his broadcast signal.{\b0}
+Dialogue: 1,0:06:09.59,0:06:12.67,Default,,0,0,0,,{\b1}The IT team is working on it.\NThey need a little time.{\b0}
+Dialogue: 1,0:06:12.72,0:06:14.38,Default,,0,0,0,,{\b1}We're out of that.{\b0}
+Dialogue: 1,0:06:14.43,0:06:18.01,Default,,0,0,0,,{\b1}Once the believers see this,\Nit'll spread like wildfire.{\b0}
+Dialogue: 1,0:06:18.72,0:06:20.18,Default,,0,0,0,,{\b1}At this rate...{\b0}
+Dialogue: 1,0:06:20.22,0:06:22.73,Default,,0,0,0,,{\b1}Blankster's powers\Nwill be reduced to nothing.{\b0}
+Dialogue: 1,0:06:22.77,0:06:24.52,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:06:24.56,0:06:25.94,Default,,0,0,0,,{\b1}[MALE COMMENTATOR 4A]\NIron Fist is facing{\b0}
+Dialogue: 1,0:06:25.98,0:06:28.02,Default,,0,0,0,,{\b1}the biggest challenge\Nof his career!{\b0}
+Dialogue: 1,0:06:28.07,0:06:29.23,Default,,0,0,0,,{\b1}A miss on the right.{\b0}
+Dialogue: 1,0:06:29.27,0:06:31.19,Default,,0,0,0,,{\b1}Coming back at him\Nfrom the left!{\b0}
+Dialogue: 1,0:06:31.24,0:06:34.20,Default,,0,0,0,,{\b1}It's his first time\Nin an amateur competition.{\b0}
+Dialogue: 1,0:06:34.24,0:06:35.61,Default,,0,0,0,,{\b1}Though his skills\Naren't polished,{\b0}
+Dialogue: 1,0:06:35.65,0:06:37.37,Default,,0,0,0,,{\b1}his strength is impressive.{\b0}
+Dialogue: 1,0:06:37.41,0:06:40.24,Default,,0,0,0,,{\b1}"Iron Fist" is a fitting name!{\b0}
+Dialogue: 1,0:06:40.28,0:06:42.04,Default,,0,0,0,,{\b1}This isn't the real you.{\b0}
+Dialogue: 1,0:06:42.54,0:06:44.29,Default,,0,0,0,,{\b1}This is...{\b0}
+Dialogue: 1,0:06:44.33,0:06:46.38,Default,,0,0,0,,{\b1}a low-level boxer\Nof average talent{\b0}
+Dialogue: 1,0:06:46.41,0:06:48.38,Default,,0,0,0,,{\b1}who only wins\Nbecause he stuffs his gloves{\b0}
+Dialogue: 1,0:06:48.42,0:06:50.13,Default,,0,0,0,,{\b1}with pathetic metal plates!{\b0}
+Dialogue: 1,0:06:50.67,0:06:53.80,Default,,0,0,0,,{\b1}Without your cheap tricks,\Nwithout your persona,{\b0}
+Dialogue: 1,0:06:53.84,0:06:56.68,Default,,0,0,0,,{\b1}I see you for the liar you are!{\b0}
+Dialogue: 1,0:06:57.51,0:06:59.35,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:07:00.01,0:07:02.39,Default,,0,0,0,,{\b1}You are powerless!{\b0}
+Dialogue: 1,0:07:02.43,0:07:04.68,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:07:06.98,0:07:08.81,Default,,0,0,0,,{\b1}[thuds]{\b0}
+Dialogue: 1,0:07:08.86,0:07:10.44,Default,,0,0,0,,{\b1}Take a good look.{\b0}
+Dialogue: 1,0:07:10.48,0:07:12.94,Default,,0,0,0,,{\b1}Once you tear apart\NTreeman's pretty packaging,{\b0}
+Dialogue: 1,0:07:12.98,0:07:14.82,Default,,0,0,0,,{\b1}your heroes are empty!{\b0}
+Dialogue: 1,0:07:14.86,0:07:15.86,Default,,0,0,0,,{\b1}[MISS J]\NHurry up!{\b0}
+Dialogue: 1,0:07:15.90,0:07:17.28,Default,,0,0,0,,{\b1}You have one minute.{\b0}
+Dialogue: 1,0:07:17.32,0:07:19.82,Default,,0,0,0,,{\b1}Replace the broadcast\Nwith something else.{\b0}
+Dialogue: 1,0:07:19.87,0:07:21.58,Default,,0,0,0,,{\b1}Or I'll replace all of you!{\b0}
+Dialogue: 1,0:07:22.08,0:07:23.33,Default,,0,0,0,,{\b1}Well, Nice.{\b0}
+Dialogue: 1,0:07:23.66,0:07:25.96,Default,,0,0,0,,{\b1}I hope you're ready\Nfor your turn.{\b0}
+Dialogue: 1,0:07:26.00,0:07:28.08,Default,,0,0,0,,{\b1}I'll show them all the truth!{\b0}
+Dialogue: 1,0:07:28.13,0:07:30.38,Default,,0,0,0,,{\b1}That your perfection is a veil.{\b0}
+Dialogue: 1,0:07:30.42,0:07:34.09,Default,,0,0,0,,{\b1}Concealing your miserable,\Nsniveling soul.{\b0}
+Dialogue: 1,0:07:34.92,0:07:37.63,Default,,0,0,0,,{\b1}[MALE ADVERTISOR 1A]\NWhat is a hero?{\b0}
+Dialogue: 1,0:07:38.72,0:07:41.35,Default,,0,0,0,,{\b1}A ray of light in the darkness.{\b0}
+Dialogue: 1,0:07:41.39,0:07:43.72,Default,,0,0,0,,{\b1}A guardian in a moment of need.{\b0}
+Dialogue: 1,0:07:44.77,0:07:48.85,Default,,0,0,0,,{\b1}A savior made perfect\Nby and for the people.{\b0}
+Dialogue: 1,0:07:49.35,0:07:53.57,Default,,0,0,0,,{\b1}We live in a world where heroes\Nare forged by trust.{\b0}
+Dialogue: 1,0:07:53.61,0:07:56.61,Default,,0,0,0,,{\b1}You have the power\Nto create heroes.{\b0}
+Dialogue: 1,0:07:56.65,0:08:00.45,Default,,0,0,0,,{\b1}And with hard work,\Nyou can become a hero, too!{\b0}
+Dialogue: 1,0:08:03.28,0:08:06.83,Default,,0,0,0,,{\b1}To Be Hero X!{\b0}
+Dialogue: 1,0:08:09.37,0:08:11.08,Default,,0,0,0,,{\b1}What saccharine garbage\Nwas that?{\b0}
+Dialogue: 1,0:08:11.13,0:08:14.09,Default,,0,0,0,,{\b1}It was the most recent promo\Nwe found in your inbox,{\b0}
+Dialogue: 1,0:08:14.13,0:08:15.59,Default,,0,0,0,,{\b1}He's moving!{\b0}
+Dialogue: 1,0:08:16.59,0:08:17.67,Default,,0,0,0,,{\b1}Hey, Nice.{\b0}
+Dialogue: 1,0:08:17.71,0:08:19.30,Default,,0,0,0,,{\b1}[Lin Ling groaning]{\b0}
+Dialogue: 1,0:08:19.34,0:08:20.72,Default,,0,0,0,,{\b1}[MISS J]\NWhat are you doing?{\b0}
+Dialogue: 1,0:08:20.76,0:08:23.10,Default,,0,0,0,,{\b1}Say no! Don't go!{\b0}
+Dialogue: 1,0:08:23.14,0:08:24.51,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:08:25.01,0:08:26.81,Default,,0,0,0,,{\b1}[Lin Ling groaning]{\b0}
+Dialogue: 1,0:08:27.31,0:08:30.23,Default,,0,0,0,,{\b1}You know you can't go against\Nwhat your fans want!{\b0}
+Dialogue: 1,0:08:30.27,0:08:31.60,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:31.65,0:08:33.44,Default,,0,0,0,,{\b1}[Lin Ling groaning]{\b0}
+Dialogue: 1,0:08:33.48,0:08:35.73,Default,,0,0,0,,{\b1}Say no, don't go!{\b0}
+Dialogue: 1,0:08:36.49,0:08:38.53,Default,,0,0,0,,{\b1}[Lin Ling groaning]{\b0}
+Dialogue: 1,0:08:38.57,0:08:40.20,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:08:40.24,0:08:41.66,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:08:41.70,0:08:43.78,Default,,0,0,0,,{\b1}[Lin Ling groaning]{\b0}
+Dialogue: 1,0:08:50.96,0:08:52.92,Default,,0,0,0,,{\b1}[door opens]{\b0}
+Dialogue: 1,0:08:52.96,0:08:54.21,Default,,0,0,0,,{\b1}Nice, wait!{\b0}
+Dialogue: 1,0:08:54.25,0:08:56.34,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:03.64,0:09:05.14,Default,,0,0,0,,{\b1}Sorry, ma'am...{\b0}
+Dialogue: 1,0:09:06.10,0:09:07.47,Default,,0,0,0,,{\b1}but I'm not Nice.{\b0}
+Dialogue: 1,0:09:07.52,0:09:08.85,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:09:08.89,0:09:10.85,Default,,0,0,0,,{\b1}-[MISS J] Stop him!\N-[JAM] Yes,, ma'am!{\b0}
+Dialogue: 1,0:09:10.89,0:09:12.44,Default,,0,0,0,,{\b1}[door closes]{\b0}
+Dialogue: 1,0:09:12.48,0:09:14.52,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:25.66,0:09:28.45,Default,,0,0,0,,{\b1}To tell you the truth,\NI'm not sure.{\b0}
+Dialogue: 1,0:09:28.50,0:09:30.75,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:30.79,0:09:33.88,Default,,0,0,0,,{\b1}But I have an excellent idea\Nof what I don't want.{\b0}
+Dialogue: 1,0:09:34.75,0:09:35.92,Default,,0,0,0,,{\b1}[Lin Ling trembling]{\b0}
+Dialogue: 1,0:09:35.96,0:09:37.96,Default,,0,0,0,,{\b1}[LIN LING]\NI'm such an idiot.{\b0}
+Dialogue: 1,0:09:39.05,0:09:41.67,Default,,0,0,0,,{\b1}I never wanted to be Nice.{\b0}
+Dialogue: 1,0:09:41.72,0:09:43.30,Default,,0,0,0,,{\b1}That wasn't my dream.{\b0}
+Dialogue: 1,0:09:43.34,0:09:45.22,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:45.89,0:09:48.35,Default,,0,0,0,,{\b1}I wanted to be a real hero.{\b0}
+Dialogue: 1,0:09:48.39,0:09:50.31,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:09:58.65,0:09:59.90,Default,,0,0,0,,{\b1}[SUPPORTERS]\NSay no, don't go!{\b0}
+Dialogue: 1,0:09:59.94,0:10:01.61,Default,,0,0,0,,{\b1}Ice him out, Nice!{\b0}
+Dialogue: 1,0:10:01.65,0:10:04.82,Default,,0,0,0,,{\b1}Say no, don't go!\NIce him out, Nice!{\b0}
+Dialogue: 1,0:10:04.86,0:10:08.33,Default,,0,0,0,,{\b1}Say no, don't go!\NIce him out, Nice!{\b0}
+Dialogue: 1,0:10:08.37,0:10:11.50,Default,,0,0,0,,{\b1}Say no, don't go!\NIce him out, Nice!{\b0}
+Dialogue: 1,0:10:11.62,0:10:12.87,Default,,0,0,0,,{\b1}Say no, don't go!{\b0}
+Dialogue: 1,0:10:12.91,0:10:15.42,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:10:18.34,0:10:19.88,Default,,0,0,0,,{\b1}[FEMALE 4B]\NWho the heck is this guy?{\b0}
+Dialogue: 1,0:10:19.92,0:10:21.63,Default,,0,0,0,,{\b1}[FEMALE 4C]\NMaybe he's a hero?{\b0}
+Dialogue: 1,0:10:21.67,0:10:23.13,Default,,0,0,0,,{\b1}[MALE 4A] Doesn't look like\Nany hero I've ever seen.{\b0}
+Dialogue: 1,0:10:23.17,0:10:24.63,Default,,0,0,0,,{\b1}[FEMALE 4D]\NHe's kind of dressed like Nice.{\b0}
+Dialogue: 1,0:10:24.67,0:10:25.26,Default,,0,0,0,,{\b1}[MALE SUPPORTER 4B]\NIs he a look-alike?{\b0}
+Dialogue: 1,0:10:25.30,0:10:26.72,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:27.35,0:10:29.26,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:10:29.31,0:10:31.27,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:10:33.18,0:10:35.35,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:10:36.77,0:10:40.65,Default,,0,0,0,,{\b1}[LIN LING] If I can't protect\Nthe person I care about most...{\b0}
+Dialogue: 1,0:10:40.69,0:10:42.53,Default,,0,0,0,,{\b1}there's no point being a hero.{\b0}
+Dialogue: 1,0:10:42.57,0:10:43.78,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:10:43.82,0:10:46.91,Default,,0,0,0,,{\b1}[LIN LING] Firm Man,\NI'm not Nice.{\b0}
+Dialogue: 1,0:10:47.45,0:10:50.49,Default,,0,0,0,,{\b1}[FIRM MAN] Whoever you are,\Njust be yourself.{\b0}
+Dialogue: 1,0:10:50.53,0:10:53.37,Default,,0,0,0,,{\b1}[LIN LING]\NI'd rather be who I was before.{\b0}
+Dialogue: 1,0:10:53.41,0:10:54.79,Default,,0,0,0,,{\b1}[SUPPORTERS]\NSay no, don't go!{\b0}
+Dialogue: 1,0:10:54.83,0:10:56.46,Default,,0,0,0,,{\b1}Ice him out, Nice!{\b0}
+Dialogue: 1,0:10:56.50,0:11:00.13,Default,,0,0,0,,{\b1}Say no, don't go!\NIce him out, Nice!{\b0}
+Dialogue: 1,0:11:03.55,0:11:05.17,Default,,0,0,0,,{\b1}[glass shattering]{\b0}
+Dialogue: 1,0:11:06.01,0:11:07.39,Default,,0,0,0,,{\b1}[GOD EYE]\NI didn't think his powers{\b0}
+Dialogue: 1,0:11:07.43,0:11:08.89,Default,,0,0,0,,{\b1}would diminish so quickly.{\b0}
+Dialogue: 1,0:11:08.93,0:11:11.05,Default,,0,0,0,,{\b1}Those believers of his\Nare worthless.{\b0}
+Dialogue: 1,0:11:11.10,0:11:12.68,Default,,0,0,0,,{\b1}Their loyalty doesn't go far.{\b0}
+Dialogue: 1,0:11:12.72,0:11:13.93,Default,,0,0,0,,{\b1}Ah?{\b0}
+Dialogue: 1,0:11:13.98,0:11:16.14,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:11:20.11,0:11:22.77,Default,,0,0,0,,{\b1}[footfall]{\b0}
+Dialogue: 1,0:11:26.61,0:11:27.78,Default,,0,0,0,,{\b1}Aha!{\b0}
+Dialogue: 1,0:11:27.82,0:11:30.24,Default,,0,0,0,,{\b1}Our star takes\Nthe stage at last.{\b0}
+Dialogue: 1,0:11:30.28,0:11:32.99,Default,,0,0,0,,{\b1}Time to show everyone\Nwho you really are!{\b0}
+Dialogue: 1,0:11:33.04,0:11:36.87,Default,,0,0,0,,{\b1}Prepare for the cold,\Nhard truth!{\b0}
+Dialogue: 1,0:11:37.75,0:11:40.00,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:11:45.92,0:11:47.84,Default,,0,0,0,,{\b1}Just go,\Nwe need him back yesterday!{\b0}
+Dialogue: 1,0:11:47.88,0:11:49.47,Default,,0,0,0,,{\b1}-Ma'am, look!\N-What the...{\b0}
+Dialogue: 1,0:11:49.51,0:11:51.35,Default,,0,0,0,,{\b1}How are they hijacking\Nour signal?{\b0}
+Dialogue: 1,0:11:51.39,0:11:54.01,Default,,0,0,0,,{\b1}[FAN 1B] That's Nice up there?\NWhat?{\b0}
+Dialogue: 1,0:11:54.06,0:11:55.35,Default,,0,0,0,,{\b1}[SUPPORTER 4F]\NSomeone ran out before,{\b0}
+Dialogue: 1,0:11:55.39,0:11:56.98,Default,,0,0,0,,{\b1}is it the same guy?{\b0}
+Dialogue: 1,0:11:57.02,0:11:59.69,Default,,0,0,0,,{\b1}You can still invite\Nsome honesty into your life.{\b0}
+Dialogue: 1,0:11:59.73,0:12:02.61,Default,,0,0,0,,{\b1}Why don't you properly\Nintroduce yourself?{\b0}
+Dialogue: 1,0:12:03.98,0:12:05.57,Default,,0,0,0,,{\b1}[LIN LING]\NThe real Nice...{\b0}
+Dialogue: 1,0:12:06.65,0:12:08.70,Default,,0,0,0,,{\b1}has been dead for a while.{\b0}
+Dialogue: 1,0:12:10.87,0:12:12.62,Default,,0,0,0,,{\b1}My name's Lin Ling{\b0}
+Dialogue: 1,0:12:12.66,0:12:14.24,Default,,0,0,0,,{\b1}and I'm a nobody.{\b0}
+Dialogue: 1,0:12:14.28,0:12:16.00,Default,,0,0,0,,{\b1}My name's Lin Ling{\b0}
+Dialogue: 1,0:12:16.04,0:12:17.37,Default,,0,0,0,,{\b1}and I'm a nobody.{\b0}
+Dialogue: 1,0:12:17.41,0:12:19.08,Default,,0,0,0,,{\b1}My name's Lin Ling{\b0}
+Dialogue: 1,0:12:19.12,0:12:20.46,Default,,0,0,0,,{\b1}and I'm a nobody.{\b0}
+Dialogue: 1,0:12:20.50,0:12:22.17,Default,,0,0,0,,{\b1}My name's Lin Ling{\b0}
+Dialogue: 1,0:12:22.21,0:12:23.21,Default,,0,0,0,,{\b1}and I'm a nobody.{\b0}
+Dialogue: 1,0:12:23.25,0:12:24.75,Default,,0,0,0,,{\b1}That's the nail in the coffin.{\b0}
+Dialogue: 1,0:12:24.79,0:12:27.17,Default,,0,0,0,,{\b1}[FAN 1B]\NWait, he died?{\b0}
+Dialogue: 1,0:12:27.22,0:12:30.47,Default,,0,0,0,,{\b1}We're his biggest fans,\Nwe deserve a real explanation!{\b0}
+Dialogue: 1,0:12:30.51,0:12:35.01,Default,,0,0,0,,{\b1}[indistinct chatter]{\b0}
+Dialogue: 1,0:12:38.35,0:12:40.98,Default,,0,0,0,,{\b1}Up till recently,\NI was an average guy.{\b0}
+Dialogue: 1,0:12:41.02,0:12:43.56,Default,,0,0,0,,{\b1}My job was writing\NPR campaigns,{\b0}
+Dialogue: 1,0:12:43.61,0:12:45.52,Default,,0,0,0,,{\b1}promoting heroes.{\b0}
+Dialogue: 1,0:12:45.57,0:12:48.53,Default,,0,0,0,,{\b1}That role changed\Nwhen one day, I became Nice.{\b0}
+Dialogue: 1,0:12:49.03,0:12:50.65,Default,,0,0,0,,{\b1}I inherited his Trust Value.{\b0}
+Dialogue: 1,0:12:50.70,0:12:52.41,Default,,0,0,0,,{\b1}[SUPPORTER 4F]\NYou're lying!{\b0}
+Dialogue: 1,0:12:52.45,0:12:53.82,Default,,0,0,0,,{\b1}[LIN LING] For a long time,\NI tried to shape myself{\b0}
+Dialogue: 1,0:12:53.87,0:12:56.03,Default,,0,0,0,,{\b1}in the image\Nof the Nice I knew.{\b0}
+Dialogue: 1,0:12:56.08,0:12:59.12,Default,,0,0,0,,{\b1}I felt like I was finally\Ndoing something worthwhile.{\b0}
+Dialogue: 1,0:12:59.79,0:13:01.58,Default,,0,0,0,,{\b1}So, I kept pretending.{\b0}
+Dialogue: 1,0:13:01.63,0:13:03.50,Default,,0,0,0,,{\b1}ignored the warnings.{\b0}
+Dialogue: 1,0:13:03.54,0:13:04.92,Default,,0,0,0,,{\b1}And lost myself.{\b0}
+Dialogue: 1,0:13:05.50,0:13:07.92,Default,,0,0,0,,{\b1}And now,\NI'm losing my new identity.{\b0}
+Dialogue: 1,0:13:08.51,0:13:10.47,Default,,0,0,0,,{\b1}-So please--\N-[GOD EYE] Shut up!{\b0}
+Dialogue: 1,0:13:10.51,0:13:12.34,Default,,0,0,0,,{\b1}[GOD EYE]\NYou are terribly tragic.{\b0}
+Dialogue: 1,0:13:12.39,0:13:14.85,Default,,0,0,0,,{\b1}Is this another\None of your PR stunts?{\b0}
+Dialogue: 1,0:13:14.89,0:13:17.93,Default,,0,0,0,,{\b1}If you confess to the crime,\Nyou should be prepared{\b0}
+Dialogue: 1,0:13:17.97,0:13:19.39,Default,,0,0,0,,{\b1}to take on the punishment!{\b0}
+Dialogue: 1,0:13:19.43,0:13:21.14,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:21.18,0:13:22.65,Default,,0,0,0,,{\b1}[LIN LING]\NPlease, just let Moon go.{\b0}
+Dialogue: 1,0:13:22.69,0:13:24.06,Default,,0,0,0,,{\b1}Why should I?{\b0}
+Dialogue: 1,0:13:24.11,0:13:26.32,Default,,0,0,0,,{\b1}She was your partner\Nin this heinous ruse!{\b0}
+Dialogue: 1,0:13:26.36,0:13:28.28,Default,,0,0,0,,{\b1}[LIN LING]\NSo, be it.{\b0}
+Dialogue: 1,0:13:28.32,0:13:30.65,Default,,0,0,0,,{\b1}Even if I lost my Trust.{\b0}
+Dialogue: 1,0:13:30.69,0:13:32.99,Default,,0,0,0,,{\b1}Even if I'm not Nice anymore.{\b0}
+Dialogue: 1,0:13:33.03,0:13:34.91,Default,,0,0,0,,{\b1}I have no choice.{\b0}
+Dialogue: 1,0:13:35.74,0:13:37.20,Default,,0,0,0,,{\b1}For Moon.{\b0}
+Dialogue: 1,0:13:38.20,0:13:41.41,Default,,0,0,0,,{\b1}I'll defeat you\Nif it's the last thing I do!{\b0}
+Dialogue: 1,0:13:41.46,0:13:43.42,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:13:43.46,0:13:45.63,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:13:46.34,0:13:47.88,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:13:47.92,0:13:49.71,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:13:55.97,0:13:58.35,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:13:59.43,0:14:01.39,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:14:01.43,0:14:03.52,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:14:05.52,0:14:07.27,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:14:07.31,0:14:08.98,Default,,0,0,0,,{\b1}[FAN 1B]\NIs this guy insane?{\b0}
+Dialogue: 1,0:14:09.02,0:14:12.03,Default,,0,0,0,,{\b1}He's not even really with Moon,\Nwhy is he doing this?{\b0}
+Dialogue: 1,0:14:12.07,0:14:14.40,Default,,0,0,0,,{\b1}But if the real Nice\Nis actually dead,{\b0}
+Dialogue: 1,0:14:14.45,0:14:16.57,Default,,0,0,0,,{\b1}then it was this guy\Nwho cried over her death{\b0}
+Dialogue: 1,0:14:16.62,0:14:18.12,Default,,0,0,0,,{\b1}at the engagement.{\b0}
+Dialogue: 1,0:14:18.16,0:14:19.70,Default,,0,0,0,,{\b1}He means it!{\b0}
+Dialogue: 1,0:14:20.75,0:14:22.71,Default,,0,0,0,,{\b1}There goes his future.{\b0}
+Dialogue: 1,0:14:22.75,0:14:25.17,Default,,0,0,0,,{\b1}And my future along with it.{\b0}
+Dialogue: 1,0:14:25.21,0:14:26.84,Default,,0,0,0,,{\b1}I'm in hell.{\b0}
+Dialogue: 1,0:14:26.88,0:14:28.75,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:14:28.79,0:14:30.21,Default,,0,0,0,,{\b1}[FEMALE 4A] [gasps]\NWhat is he doing?{\b0}
+Dialogue: 1,0:14:30.25,0:14:31.34,Default,,0,0,0,,{\b1}[FEMALE 4B]\NHe has no powers,{\b0}
+Dialogue: 1,0:14:31.38,0:14:32.55,Default,,0,0,0,,{\b1}he's playing pretend.{\b0}
+Dialogue: 1,0:14:32.59,0:14:34.17,Default,,0,0,0,,{\b1}[MALE 4A]\NThat dude's gonna die.{\b0}
+Dialogue: 1,0:14:34.22,0:14:36.09,Default,,0,0,0,,{\b1}[FEMALE 4C] The Association\Nhas to step in, right?{\b0}
+Dialogue: 1,0:14:36.85,0:14:38.93,Default,,0,0,0,,{\b1}[MALE 4B] Yeah, but they'll\Nlook totally guilty if they do.{\b0}
+Dialogue: 1,0:14:38.97,0:14:40.26,Default,,0,0,0,,{\b1}[MALE 4C] He never\Nshould have pretended{\b0}
+Dialogue: 1,0:14:40.31,0:14:42.35,Default,,0,0,0,,{\b1}to be a hero\Nin the first place.{\b0}
+Dialogue: 1,0:14:42.39,0:14:45.14,Default,,0,0,0,,{\b1}He made his bed,\Nnow he's gotta lie in it.{\b0}
+Dialogue: 1,0:14:46.31,0:14:47.73,Default,,0,0,0,,{\b1}[grunting]{\b0}
+Dialogue: 1,0:14:47.77,0:14:50.36,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:14:51.07,0:14:52.82,Default,,0,0,0,,{\b1}[grunts]\N[thuds]{\b0}
+Dialogue: 1,0:14:53.86,0:14:54.90,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:14:54.94,0:14:57.07,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:14:57.11,0:14:58.74,Default,,0,0,0,,{\b1}On "Nice's" cue,{\b0}
+Dialogue: 1,0:14:58.78,0:15:01.12,Default,,0,0,0,,{\b1}our farce draws to a close.{\b0}
+Dialogue: 1,0:15:01.16,0:15:04.12,Default,,0,0,0,,{\b1}Now, see your heroes\Nfor what they truly are.{\b0}
+Dialogue: 1,0:15:04.16,0:15:07.00,Default,,0,0,0,,{\b1}Sacks of skin,\Nuseless without your ardor!{\b0}
+Dialogue: 1,0:15:07.04,0:15:09.54,Default,,0,0,0,,{\b1}Real heroes have gone extinct{\b0}
+Dialogue: 1,0:15:09.59,0:15:10.96,Default,,0,0,0,,{\b1}because of their actions!{\b0}
+Dialogue: 1,0:15:11.00,0:15:13.01,Default,,0,0,0,,{\b1}And while your agencies\Nand associations{\b0}
+Dialogue: 1,0:15:13.05,0:15:16.63,Default,,0,0,0,,{\b1}are responsible for pulling\Nthese pretenders' strings,{\b0}
+Dialogue: 1,0:15:16.68,0:15:19.72,Default,,0,0,0,,{\b1}you rubes empower them\Nwith your blind faith!{\b0}
+Dialogue: 1,0:15:19.76,0:15:21.97,Default,,0,0,0,,{\b1}Quit talking nonsense.{\b0}
+Dialogue: 1,0:15:22.01,0:15:23.97,Default,,0,0,0,,{\b1}[groaning]{\b0}
+Dialogue: 1,0:15:26.60,0:15:29.56,Default,,0,0,0,,{\b1}[GOD EYE] So, you've developed\Na taste for playing the savior.{\b0}
+Dialogue: 1,0:15:29.61,0:15:31.02,Default,,0,0,0,,{\b1}But without your trappings,{\b0}
+Dialogue: 1,0:15:31.06,0:15:33.07,Default,,0,0,0,,{\b1}you're a poor fit\Nfor the role, I'm afraid.{\b0}
+Dialogue: 1,0:15:33.11,0:15:34.53,Default,,0,0,0,,{\b1}You deceive your believers,{\b0}
+Dialogue: 1,0:15:34.57,0:15:36.82,Default,,0,0,0,,{\b1}and expect them\Nto cheer you on?{\b0}
+Dialogue: 1,0:15:36.86,0:15:40.24,Default,,0,0,0,,{\b1}What would I need someone\Nto cheer me on for?{\b0}
+Dialogue: 1,0:15:41.16,0:15:42.91,Default,,0,0,0,,{\b1}I'm a hero.{\b0}
+Dialogue: 1,0:15:42.95,0:15:45.00,Default,,0,0,0,,{\b1}Anybody can be a hero.{\b0}
+Dialogue: 1,0:15:45.04,0:15:46.46,Default,,0,0,0,,{\b1}Quit rattling off ad copy{\b0}
+Dialogue: 1,0:15:46.50,0:15:48.88,Default,,0,0,0,,{\b1}and look at the situation\Nyou're in!{\b0}
+Dialogue: 1,0:15:48.92,0:15:50.67,Default,,0,0,0,,{\b1}[LIN LING]\NThis whole time,{\b0}
+Dialogue: 1,0:15:50.71,0:15:52.25,Default,,0,0,0,,{\b1}there was one moment{\b0}
+Dialogue: 1,0:15:52.29,0:15:55.01,Default,,0,0,0,,{\b1}I truly wanted\Nto become a hero.{\b0}
+Dialogue: 1,0:15:55.80,0:15:58.22,Default,,0,0,0,,{\b1}It wasn't\Nwhen they made me Nice.{\b0}
+Dialogue: 1,0:15:59.14,0:16:02.05,Default,,0,0,0,,{\b1}It wasn't\Nwhen I reached the top ten.{\b0}
+Dialogue: 1,0:16:02.55,0:16:04.64,Default,,0,0,0,,{\b1}It was when I met her.{\b0}
+Dialogue: 1,0:16:04.68,0:16:07.02,Default,,0,0,0,,{\b1}When I fell for her.{\b0}
+Dialogue: 1,0:16:07.06,0:16:08.39,Default,,0,0,0,,{\b1}I found someone.{\b0}
+Dialogue: 1,0:16:08.44,0:16:12.15,Default,,0,0,0,,{\b1}A girl I would give up\Nmy life for!{\b0}
+Dialogue: 1,0:16:12.19,0:16:13.77,Default,,0,0,0,,{\b1}[screams]{\b0}
+Dialogue: 1,0:16:13.82,0:16:15.69,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:15.74,0:16:16.86,Default,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:16:16.90,0:16:18.70,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:16:18.74,0:16:20.74,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:16:25.58,0:16:27.00,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:16:27.41,0:16:28.62,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:16:28.66,0:16:29.71,Default,,0,0,0,,{\b1}Moron!{\b0}
+Dialogue: 1,0:16:29.75,0:16:30.75,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:16:30.79,0:16:33.04,Default,,0,0,0,,{\b1}Impossible!\N[grunts]{\b0}
+Dialogue: 1,0:16:33.09,0:16:34.50,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:16:34.54,0:16:36.42,Default,,0,0,0,,{\b1}[GOD EYE'S GLASSES]\NVulnerability detected.{\b0}
+Dialogue: 1,0:16:36.46,0:16:38.42,Default,,0,0,0,,{\b1}Vulnerability detected.{\b0}
+Dialogue: 1,0:16:38.47,0:16:40.34,Default,,0,0,0,,{\b1}Vulnerability detected.{\b0}
+Dialogue: 1,0:16:40.38,0:16:42.89,Default,,0,0,0,,{\b1}Vulnerability detected.{\b0}
+Dialogue: 1,0:16:42.93,0:16:44.22,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:16:44.68,0:16:47.35,Default,,0,0,0,,{\b1}No, no, no!\NThis must be a bug!{\b0}
+Dialogue: 1,0:16:47.39,0:16:48.64,Default,,0,0,0,,{\b1}[LIN LING]\NGet back here!{\b0}
+Dialogue: 1,0:16:48.68,0:16:50.02,Default,,0,0,0,,{\b1}[God Eye grunts]{\b0}
+Dialogue: 1,0:16:52.02,0:16:53.06,Default,,0,0,0,,{\b1}Ugh!{\b0}
+Dialogue: 1,0:16:53.11,0:16:54.69,Default,,0,0,0,,{\b1}[trembling]{\b0}
+Dialogue: 1,0:16:58.19,0:16:59.70,Default,,0,0,0,,{\b1}[groans]{\b0}
+Dialogue: 1,0:17:04.74,0:17:06.58,Default,,0,0,0,,{\b1}I've destroyed heroes!{\b0}
+Dialogue: 1,0:17:06.62,0:17:09.12,Default,,0,0,0,,{\b1}You think\Nan ordinary person like you{\b0}
+Dialogue: 1,0:17:09.16,0:17:10.58,Default,,0,0,0,,{\b1}can beat me?{\b0}
+Dialogue: 1,0:17:10.62,0:17:13.71,Default,,0,0,0,,{\b1}I'll kill you,\NI'll kill you, I'll kill you!{\b0}
+Dialogue: 1,0:17:13.75,0:17:16.50,Default,,0,0,0,,{\b1}Hey, what was his\Nreal name again?{\b0}
+Dialogue: 1,0:17:16.55,0:17:19.05,Default,,0,0,0,,{\b1}I wanna say it was Lin Ling.{\b0}
+Dialogue: 1,0:17:19.09,0:17:21.89,Default,,0,0,0,,{\b1}Cheating assholes like you\Ndon't deserve respect.{\b0}
+Dialogue: 1,0:17:21.93,0:17:23.89,Default,,0,0,0,,{\b1}You don't deserve anything!{\b0}
+Dialogue: 1,0:17:23.93,0:17:26.18,Default,,0,0,0,,{\b1}They painted you as perfect!{\b0}
+Dialogue: 1,0:17:26.22,0:17:28.06,Default,,0,0,0,,{\b1}And I'll paint you with blood!{\b0}
+Dialogue: 1,0:17:28.10,0:17:30.18,Default,,0,0,0,,{\b1}I won't let them ignore me!{\b0}
+Dialogue: 1,0:17:30.23,0:17:33.35,Default,,0,0,0,,{\b1}I'll show the world who really\Ndeserves to be a hero!{\b0}
+Dialogue: 1,0:17:33.40,0:17:34.81,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:17:35.61,0:17:36.98,Default,,0,0,0,,{\b1}[all gasp]{\b0}
+Dialogue: 1,0:17:37.03,0:17:39.53,Default,,0,0,0,,{\b1}You can do it, Lin Ling!{\b0}
+Dialogue: 1,0:17:43.03,0:17:44.99,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:45.03,0:17:46.91,Default,,0,0,0,,{\b1}[electricity crackling]{\b0}
+Dialogue: 1,0:17:46.95,0:17:48.45,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:17:50.20,0:17:51.79,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:17:52.46,0:17:55.00,Default,,0,0,0,,{\b1}-Yes!\N-[TOGETHER] We're with you!{\b0}
+Dialogue: 1,0:17:55.04,0:17:56.75,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:17:57.50,0:17:58.92,Default,,0,0,0,,{\b1}[grunts]{\b0}
+Dialogue: 1,0:18:01.72,0:18:03.22,Default,,0,0,0,,{\b1}[GOD EYE]\NThis can't be.{\b0}
+Dialogue: 1,0:18:03.26,0:18:04.34,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:18:04.39,0:18:06.14,Default,,0,0,0,,{\b1}What is this power?{\b0}
+Dialogue: 1,0:18:06.18,0:18:07.51,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:18:07.56,0:18:08.85,Default,,0,0,0,,{\b1}[TOGETHER]\NKeep fighting.{\b0}
+Dialogue: 1,0:18:08.89,0:18:10.47,Default,,0,0,0,,{\b1}Keep fighting!{\b0}
+Dialogue: 1,0:18:10.52,0:18:11.73,Default,,0,0,0,,{\b1}Keep fighting.{\b0}
+Dialogue: 1,0:18:11.77,0:18:13.77,Default,,0,0,0,,{\b1}Keep fighting!{\b0}
+Dialogue: 1,0:18:14.44,0:18:15.98,Default,,0,0,0,,{\b1}[trembling]{\b0}
+Dialogue: 1,0:18:16.52,0:18:18.61,Default,,0,0,0,,{\b1}[GOD EYE]\NSo many vulnerabilities.{\b0}
+Dialogue: 1,0:18:18.65,0:18:20.15,Default,,0,0,0,,{\b1}What do I do?{\b0}
+Dialogue: 1,0:18:21.07,0:18:22.69,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:18:25.66,0:18:27.83,Default,,0,0,0,,{\b1}[panting]{\b0}
+Dialogue: 1,0:18:27.87,0:18:29.62,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:18:29.66,0:18:32.33,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:18:33.12,0:18:34.16,Default,,0,0,0,,{\b1}Insane.{\b0}
+Dialogue: 1,0:18:34.21,0:18:35.96,Default,,0,0,0,,{\b1}You've gone insane!{\b0}
+Dialogue: 1,0:18:36.00,0:18:36.96,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:18:37.00,0:18:38.42,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:18:41.05,0:18:43.51,Default,,0,0,0,,{\b1}[growling]{\b0}
+Dialogue: 1,0:18:44.47,0:18:46.47,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:18:58.65,0:19:00.82,Default,,0,0,0,,{\b1}[ZAC]\NYou know, I like this guy.{\b0}
+Dialogue: 1,0:19:00.86,0:19:02.44,Default,,0,0,0,,{\b1}Let's sign him.{\b0}
+Dialogue: 1,0:19:02.48,0:19:03.90,Default,,0,0,0,,{\b1}[ZAC'S SECRETARY] Yes, sir.\NI'll notify Headhunter.{\b0}
+Dialogue: 1,0:19:03.94,0:19:05.57,Default,,0,0,0,,{\b1}[ZAC]\NI can handle it.{\b0}
+Dialogue: 1,0:19:05.61,0:19:07.24,Default,,0,0,0,,{\b1}We're gonna have\Nsome competition.{\b0}
+Dialogue: 1,0:19:07.28,0:19:09.24,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:11.24,0:19:12.83,Default,,0,0,0,,{\b1}[MICKY]\NInteresting.{\b0}
+Dialogue: 1,0:19:12.87,0:19:14.41,Default,,0,0,0,,{\b1}What's his hero name?{\b0}
+Dialogue: 1,0:19:14.45,0:19:15.96,Default,,0,0,0,,{\b1}[MICKY'S SECRETARY]\NHe doesn't have one, sir.{\b0}
+Dialogue: 1,0:19:16.00,0:19:17.37,Default,,0,0,0,,{\b1}He's just Lin Ling.{\b0}
+Dialogue: 1,0:19:17.42,0:19:20.09,Default,,0,0,0,,{\b1}[SUPPORTERS]\NLin Ling! Lin Ling! Lin Ling!{\b0}
+Dialogue: 1,0:19:20.13,0:19:22.63,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:23.30,0:19:24.55,Default,,0,0,0,,{\b1}[coughs]{\b0}
+Dialogue: 1,0:19:24.59,0:19:25.97,Default,,0,0,0,,{\b1}[MICKY'S SECRETARY]\NAnd he isn't a hero.{\b0}
+Dialogue: 1,0:19:26.01,0:19:27.72,Default,,0,0,0,,{\b1}He's an ordinary man.{\b0}
+Dialogue: 1,0:19:27.76,0:19:30.05,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:19:32.26,0:19:34.85,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:41.65,0:19:43.61,Default,,0,0,0,,{\b1}[growls]{\b0}
+Dialogue: 1,0:19:45.15,0:19:47.03,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:19:48.70,0:19:50.62,Default,,0,0,0,,{\b1}[trembling]{\b0}
+Dialogue: 1,0:19:50.66,0:19:54.58,Default,,0,0,0,,{\b1}How could you possibly\Naccumulate such power?{\b0}
+Dialogue: 1,0:19:55.00,0:19:57.87,Default,,0,0,0,,{\b1}Just...say it.{\b0}
+Dialogue: 1,0:19:58.50,0:20:01.84,Default,,0,0,0,,{\b1}Tell me the...truth.{\b0}
+Dialogue: 1,0:20:01.88,0:20:03.80,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:20:04.59,0:20:06.38,Default,,0,0,0,,{\b1}[crowd cheering]{\b0}
+Dialogue: 1,0:20:07.21,0:20:09.09,Default,,0,0,0,,{\b1}He was willing to die\Nto save her,{\b0}
+Dialogue: 1,0:20:09.14,0:20:11.01,Default,,0,0,0,,{\b1}that means he really\Nis the same guy{\b0}
+Dialogue: 1,0:20:11.05,0:20:12.10,Default,,0,0,0,,{\b1}from the ceremony!{\b0}
+Dialogue: 1,0:20:12.14,0:20:13.18,Default,,0,0,0,,{\b1}I love him!{\b0}
+Dialogue: 1,0:20:13.22,0:20:14.26,Default,,0,0,0,,{\b1}Good news.{\b0}
+Dialogue: 1,0:20:14.31,0:20:15.64,Default,,0,0,0,,{\b1}His Trust Value just shot up{\b0}
+Dialogue: 1,0:20:15.68,0:20:17.81,Default,,0,0,0,,{\b1}to where Nice's was before\Nall the chaos!{\b0}
+Dialogue: 1,0:20:18.14,0:20:19.52,Default,,0,0,0,,{\b1}[MISS J]\NYes.{\b0}
+Dialogue: 1,0:20:19.56,0:20:21.11,Default,,0,0,0,,{\b1}I'm going to pin\Neverything on Enlighter.{\b0}
+Dialogue: 1,0:20:21.15,0:20:23.65,Default,,0,0,0,,{\b1}The people are only focused\Non Lin Ling right now.{\b0}
+Dialogue: 1,0:20:23.69,0:20:25.65,Default,,0,0,0,,{\b1}No one's going to care\Nabout anything else.{\b0}
+Dialogue: 1,0:20:25.69,0:20:27.99,Default,,0,0,0,,{\b1}[gasps]\NWhere's Moon?{\b0}
+Dialogue: 1,0:20:28.03,0:20:29.74,Default,,0,0,0,,{\b1}Moon!{\b0}
+Dialogue: 1,0:20:30.24,0:20:32.08,Default,,0,0,0,,{\b1}It's late, I know.{\b0}
+Dialogue: 1,0:20:32.91,0:20:35.83,Default,,0,0,0,,{\b1}But now, I know\Nwhat my heart wants.{\b0}
+Dialogue: 1,0:20:35.87,0:20:37.79,Default,,0,0,0,,{\b1}[gasps]\NWhat the...{\b0}
+Dialogue: 1,0:20:37.83,0:20:40.04,Default,,0,0,0,,{\b1}[God Eye laughs]{\b0}
+Dialogue: 1,0:20:41.17,0:20:43.13,Default,,0,0,0,,{\b1}You tricked me\Nwith a mannequin?{\b0}
+Dialogue: 1,0:20:43.17,0:20:44.21,Default,,0,0,0,,{\b1}So, where is Moon?{\b0}
+Dialogue: 1,0:20:44.25,0:20:46.25,Default,,0,0,0,,{\b1}I haven't the faintest idea.{\b0}
+Dialogue: 1,0:20:46.92,0:20:49.22,Default,,0,0,0,,{\b1}The only reason\NI involved your darling Moon{\b0}
+Dialogue: 1,0:20:49.26,0:20:51.09,Default,,0,0,0,,{\b1}was to bait you\Nto tell the truth.{\b0}
+Dialogue: 1,0:20:51.14,0:20:52.64,Default,,0,0,0,,{\b1}What?{\b0}
+Dialogue: 1,0:20:52.68,0:20:54.68,Default,,0,0,0,,{\b1}Your whole thing is that\Nyou're anti-fake, yeah?{\b0}
+Dialogue: 1,0:20:54.72,0:20:55.81,Default,,0,0,0,,{\b1}You're a fraud!{\b0}
+Dialogue: 1,0:20:55.85,0:20:57.77,Default,,0,0,0,,{\b1}[GOD EYE]\NRight back at you.{\b0}
+Dialogue: 1,0:20:57.81,0:21:00.27,Default,,0,0,0,,{\b1}Perhaps now you can sympathize{\b0}
+Dialogue: 1,0:21:00.31,0:21:02.35,Default,,0,0,0,,{\b1}with my hatred of fakes.{\b0}
+Dialogue: 1,0:21:02.40,0:21:04.40,Default,,0,0,0,,{\b1}[laughs]{\b0}
+Dialogue: 1,0:21:06.86,0:21:08.11,Default,,0,0,0,,{\b1}[MALE ANCHOR 4A]\NWith their latest stunt,{\b0}
+Dialogue: 1,0:21:08.15,0:21:09.90,Default,,0,0,0,,{\b1}the mysterious\NSpotlight Organization{\b0}
+Dialogue: 1,0:21:09.95,0:21:11.82,Default,,0,0,0,,{\b1}once again brought\Nfear to the masses.{\b0}
+Dialogue: 1,0:21:11.86,0:21:14.08,Default,,0,0,0,,{\b1}The Association\Nhas expressed their concern,{\b0}
+Dialogue: 1,0:21:14.12,0:21:16.70,Default,,0,0,0,,{\b1}and has formed a special team\Nto bring them down.{\b0}
+Dialogue: 1,0:21:16.74,0:21:19.75,Default,,0,0,0,,{\b1}In other news,\Nhero Lin Ling is being praised{\b0}
+Dialogue: 1,0:21:19.79,0:21:22.50,Default,,0,0,0,,{\b1}for his heroic role\Nin the defeat of God Eye.{\b0}
+Dialogue: 1,0:21:22.54,0:21:25.38,Default,,0,0,0,,{\b1}His Trust Value remains\Nat rank ten.{\b0}
+Dialogue: 1,0:21:25.42,0:21:27.71,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:21:35.97,0:21:37.77,Default,,0,0,0,,{\b1}[water rippling]{\b0}
+Dialogue: 1,0:21:40.60,0:21:42.85,Default,,0,0,0,,{\b1}[MOON]\NMy name is Moon.{\b0}
+Dialogue: 1,0:21:42.89,0:21:44.61,Default,,0,0,0,,{\b1}I was an actress,{\b0}
+Dialogue: 1,0:21:44.65,0:21:48.69,Default,,0,0,0,,{\b1}and I was given a chance to go\Nwherever my heart desired.{\b0}
+Dialogue: 1,0:21:48.73,0:21:51.99,Default,,0,0,0,,{\b1}I dreamed of finding a place\Nwhere no one knew me,{\b0}
+Dialogue: 1,0:21:52.03,0:21:54.24,Default,,0,0,0,,{\b1}and no one would\Ndisturb my peace.{\b0}
+Dialogue: 1,0:21:54.91,0:21:57.66,Default,,0,0,0,,{\b1}I didn't think that would\Nmean a deserted island.{\b0}
+Dialogue: 1,0:21:58.79,0:22:00.58,Default,,0,0,0,,{\b1}To make matters worse.{\b0}
+Dialogue: 1,0:22:00.62,0:22:03.71,Default,,0,0,0,,{\b1}I foolishly left\Nmy teleportation device behind.{\b0}
+Dialogue: 1,0:22:03.75,0:22:05.67,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:09.71,0:22:11.92,Default,,0,0,0,,{\b1}[water crashing]{\b0}
+Dialogue: 1,0:22:14.22,0:22:16.60,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:28.98,0:22:31.86,Default,,0,0,0,,{\b1}Looks like\NI'm going to be alone{\b0}
+Dialogue: 1,0:22:31.90,0:22:33.61,Default,,0,0,0,,{\b1}for the rest of my life.{\b0}
+Dialogue: 1,0:22:35.91,0:22:37.33,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:22:37.37,0:22:39.54,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:41.37,0:22:43.00,Default,,0,0,0,,{\b1}[gasps]{\b0}
+Dialogue: 1,0:22:44.96,0:22:46.79,Default,,0,0,0,,{\b1}[whimpering]{\b0}
+Dialogue: 1,0:22:48.59,0:22:50.80,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:22:54.42,0:22:55.80,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:22:55.84,0:22:57.35,Default,,0,0,0,,{\b1}You left this.{\b0}
+Dialogue: 1,0:22:57.97,0:22:59.47,Default,,0,0,0,,{\b1}Might need it.{\b0}
+Dialogue: 1,0:23:01.10,0:23:02.56,Default,,0,0,0,,{\b1}So...{\b0}
+Dialogue: 1,0:23:02.60,0:23:03.64,Default,,0,0,0,,{\b1}having fun?{\b0}
+Dialogue: 1,0:23:03.68,0:23:05.69,Default,,0,0,0,,{\b1}Really?\N[whimpering]{\b0}
+Dialogue: 1,0:23:05.73,0:23:07.39,Default,,0,0,0,,{\b1}This is the last time\NI'm taking{\b0}
+Dialogue: 1,0:23:07.44,0:23:09.02,Default,,0,0,0,,{\b1}an extended vacation.{\b0}
+Dialogue: 1,0:23:09.07,0:23:10.90,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:23:11.36,0:23:13.57,Default,,0,0,0,,{\b1}[chuckles]{\b0}
+Dialogue: 1,0:23:14.36,0:23:16.45,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:23:18.12,0:23:19.95,Default,,0,0,0,,{\b1}[gunshot]{\b0}
+Dialogue: 1,0:23:22.29,0:23:24.54,Default,,0,0,0,,{\b1}♪{\b0}
+Dialogue: 1,0:23:24.58,0:23:26.50,Default,,0,0,0,,{\b1}[heart pounding]{\b0}
+Dialogue: 1,0:23:32.25,0:23:34.55,Default,,0,0,0,,{\b1}[water rippling]{\b0}
+
+ 
